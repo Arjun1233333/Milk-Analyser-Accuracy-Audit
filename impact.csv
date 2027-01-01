@@ -1,0 +1,5 @@
+analyser_id,centre_code,measure,species,fault_start,fault_end,litres_affected,bias_used,estimated_inr,direction,method_note
+A05,C05,fat,buffalo,2026-09-14,2026-11-29,240415.2000,-0.2507,-187282.9175,Farmers underpaid,Buffalo-only fault; both shifts affected.
+A09,C09,fat,all,2026-09-07,2026-10-24,245379.9000,-0.0619,-46747.2925,Farmers underpaid,Spread failure; both species and shifts; net mean bias used.
+A09,C09,snf,all,2026-09-07,2026-10-24,245379.9000,-0.0271,-18269.1719,Farmers underpaid,Spread failure; both species and shifts; net mean bias used.
+A12,C12,snf,all,2026-09-28,2026-11-29,373031.5000,0.2501,258572.6575,Farmers overpaid,SNF over-reading; both species and shifts.

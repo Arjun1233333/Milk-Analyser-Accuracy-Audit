@@ -1,0 +1,7 @@
+reason,fat_results_removed,snf_results_removed
+Tested more than 24 hours after collection,95,95
+Sample arrived warmer than 8.0 C,65,65
+Technician fat control outside 4.00 +/- 0.05,212,0
+Technician SNF control outside 8.50 +/- 0.08,0,5
+Lab fat result above 15 (typing error),6,0
+Lab SNF result above 15 (typing error),0,2

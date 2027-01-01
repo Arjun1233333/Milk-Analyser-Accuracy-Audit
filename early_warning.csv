@@ -1,0 +1,5 @@
+analyser_id,measure,week_of_warning,week_of_finding,weeks_earlier
+A05,fat,2026-09-21,2026-11-02,6
+A09,fat,2026-09-07,2026-11-02,8
+A09,snf,2026-09-14,2026-11-02,7
+A12,snf,2026-10-05,2026-11-02,4
